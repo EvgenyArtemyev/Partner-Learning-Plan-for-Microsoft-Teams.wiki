@@ -1,9 +1,11 @@
 Набор тренингов для [ИТ ПРО аудитории по  Microsoft Teams](https://aka.ms/teamsacademy)
 
-| Тип | Название | Язык |  |  | 
+| Тип | Название | Видео | Материалы | Язык | 
 | ------- | ------- | ------- | ------- | ------- |
-| Запись | Direct Routing Video 1: Planning for Direct Routing in Teams           Deck | English |  |  | 
-| Запись | Direct Routing Video 2: Configuring and Managing Direct Routing in Teams | English |  |  | 
-| Запись | Direct Routing Video 3: Migrating to Direct Routing in Teams | English |  |  | 
-| Запись | Upgrade from Skype for Business to Teams Video 1: Introduction to Upgrade    &   Deck | English |  |  | 
-| Запись | Upgrade from Skype for Business to Teams Video 2: Plan your upgrade | English |  |  | 
+| Запись | Direct Routing Video 1: Planning for Direct Routing in Teams | [Видео](https://aka.ms/teams-dr-plan) | [Видео](https://aka.ms/teams-direct-routing-deck) | English | 
+| Запись | Direct Routing Video 2: Configuring and Managing Direct Routing in Teams | [Видео](https://aka.ms/teams-dr-config) |  | English | 
+| Запись | Direct Routing Video 3: Migrating to Direct Routing in Teams | [Видео](https://aka.ms/teams-dr-migrate) |  | English | 
+| Запись | Upgrade from Skype for Business to Teams Video 1: Introduction to Upgrade | [Видео](https://aka.ms/teams-upgrade-intro) | [Видео](https://aka.ms/teams-upgrade-deck) | English | 
+| Запись | Upgrade from Skype for Business to Teams Video 2: Plan your upgrade | [Видео](https://aka.ms/teams-upgrade-plan) |  | English | 
+| Запись | Upgrade from Skype for Business to Teams Video 3: Coexistence and Interoperability | [Видео](https://aka.ms/teams-upgrade-coexistence-interop) |  |  | 
+| Запись | Upgrade from Skype for Business to Teams Video 4: Administrator experience | [Видео](https://aka.ms/teams-upgrade-admin) |  |  | 
