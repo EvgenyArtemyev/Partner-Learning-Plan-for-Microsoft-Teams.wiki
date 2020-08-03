@@ -1,4 +1,5 @@
 Microsoft Teams Calling and Meetings On-Demand Bootcamp – Май 2020 (https://learning.eventbuilder.com/CallingAndMeetingsBootcamp)
+
 | Тип | Название | Язык |
 | ------- | ------- | -------| 
 | Запись | Day 1: Teams Architecture (M365v257-1) | English |  |  | 
