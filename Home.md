@@ -15,5 +15,5 @@
 
 [Запись майского Microsoft Teams Calling & Meetings Boot-Camp 2020](https://github.com/EvgenyArtemyev/Partner-Learning-Plan-for-Microsoft-Teams/wiki/Microsoft-Teams-Calling-and-Meetings-On-Demand-Bootcamp). Всё только на английском.
 
-[Записи сессий с ноябрьского Microsoft Ignite 2019.]() В основном на английском языке, но некоторые переведены на русский.
+[Записи сессий с ноябрьского Microsoft Ignite 2019.](https://github.com/EvgenyArtemyev/Partner-Learning-Plan-for-Microsoft-Teams/wiki/Microsoft-Ignite-2019-%D0%9D%D0%BE%D1%8F%D0%B1%D1%80%D1%8C) В основном на английском языке, но некоторые переведены на русский.
 
