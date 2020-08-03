@@ -8,3 +8,5 @@ The Technical consultations are available for MAPS/Gold & Silver Partners and de
 
 Description of the TPD is here https://support.microsoft.com/en-us/help/3094111/technical-presales-and-deployment-services-supported-products-and-scen How to open request: http://aka.ms/TPDMSForm
 
+Сейчас доступны следующие ресурсы для обучения:
+Технические сессии от Технических консультантов Партненров Microsoft. Перейдите по ссылке чтобы получить список сессий.  
