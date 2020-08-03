@@ -1,4 +1,4 @@
-Добро пожаловать!
+### Добро пожаловать!
 
 В этой бибилотеке вы найдете коллекцию ссылок на обучающие видео, статьи и список индивидуальных технческих консультаций от Технических Консультантов Партнеров, посвященных Microsoft Teams.
 
@@ -7,7 +7,7 @@
 * Собрания в Teams и Устройства для переговороных комнат Microsoft Teams
 * Live Events
 
-Все материалы доступны публично или нужно быть зарегистрированным Партнером Microsoft.
+### Все материалы доступны публично или нужно быть зарегистрированным Партнером Microsoft.
 
 Индивидуальные технические консультации от команды Технических консуьтнатов Партнеров Microsoft доступны только для Партнеров со статусами MAPS, Silver или Gold, независимо от типа компетенции.
 Чтобы открыть обращение, перейдите по ссылке http://aka.ms/TPDRU
@@ -19,4 +19,4 @@
 * [Записи из IT Pro Academy Microsoft Teams](https://github.com/EvgenyArtemyev/Partner-Learning-Plan-for-Microsoft-Teams/wiki/)
 * [Подготовка демонстраций](https://github.com/EvgenyArtemyev/Partner-Learning-Plan-for-Microsoft-Teams/wiki/%D0%9F%D1%80%D0%BE%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B4%D0%B5%D0%BC%D0%BE%D0%BD%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D0%B9)
 * [Лицензирование](https://github.com/EvgenyArtemyev/Partner-Learning-Plan-for-Microsoft-Teams/wiki/%D0%94%D0%B8%D1%86%D0%B5%D0%BD%D0%B7%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5)
-* [Дополнительные ресурсы]()
+* [Дополнительные ресурсы](https://github.com/EvgenyArtemyev/Partner-Learning-Plan-for-Microsoft-Teams/wiki/%D0%94%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8B)
