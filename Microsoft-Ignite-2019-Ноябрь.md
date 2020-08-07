@@ -12,8 +12,7 @@
 | Запись | [Host large scale town halls, webinars, and meetings with up to 10,000 attendees with Microsoft Teams live events](https://medius.studios.ms/video/asset/HIGHMP4/IG19-MTG50) | English |
 | Запись | [How to select the right Microsoft Teams device across different space types](https://medius.studios.ms/video/asset/HIGHMP4/IG19-THR2198) | English |
 | Запись | [Learn about new, innovative and intelligent devices for Microsoft Teams](https://medius.studios.ms/video/asset/HIGHMP4/IG19-BRK3261) | English |
-| Запись | [Managing Microsoft Teams effectively](https://medius.studios.ms/video/asset/HIGHMP4/IG19-TMS40) | English |
-| Запись | [Meetings First: Microsoft Teams meetings for Skype for Business Server customers](https://medius.studios.ms/video/asset/HIGHMP4/IG19-MTG40) | English |
+| запись | [Compliance Recording and Microsoft Teams](https://myignite.techcommunity.microsoft.com/sessions/83184?source=sessions)
 | Запись | [Microsoft Teams demonstration](https://medius.studios.ms/video/asset/HIGHMP4/IG19-THR1066) | English |
 | Запись | [Microsoft Teams Phones and Peripherals for enhanced meeting and calling experiences](https://medius.studios.ms/video/asset/HIGHMP4/IG19-BRK2198) | English |
 | Запись | [Microsoft Teams Rooms deployment for an inclusive and enhanced meeting room](https://medius.studios.ms/video/asset/HIGHMP4/IG19-MTG30) | English |
