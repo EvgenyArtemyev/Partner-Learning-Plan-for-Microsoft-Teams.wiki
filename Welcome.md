@@ -49,7 +49,7 @@ https://learning.eventbuilder.com/CallingAndMeetingsBootcamp
 | Recording | [Day 5: Skype for Business to Teams Upgrade (M365v261-1)](https://learning.eventbuilder.com/event/24176) | English |
 
 # Recordings of Microsoft Ignite 2019 (November).
-These sessions are about Callings, Meetings, TMR and Live Events
+These sessions are about Callings, Meetings, Team Meeting Room devices, and Live Events
 | Type | Title |
 | -------| -------|
 | Recording | [Microsoft Teams architecture update](https://medius.studios.ms/video/asset/HIGHMP4/IG19-BRK3215) |
@@ -100,25 +100,29 @@ It is required to use Partner Account to get access to the portal.
 | recording | [Under-table installation with Slice G2 Audio Ready](https://www.youtube.com/watch?v=ViNbsAJOrJM) | HP | English |
 | recording | [Connecting the Center Room Control - Slice for Meeting Rooms G2 - HP Elite Slice G2](https://www.youtube.com/watch?v=Nx8BwYF6LUE) | HP | English |
 | recording | [Using the Center Room Control- Slice for Meeting Rooms G2 - HP Elite Slice G2](https://www.youtube.com/watch?v=xXwwHsz-ToY) | HP | English |
+|  | []() | Logitech |
+|  | []() | Yealink|
+|  | []() | Crestron |
+|  | []() | Poly |
+|  | []() | Lenovo |
+|  | []() | Logitech |
+|  | []() | Logitech |
+|  | []() | Logitech |
 
-Cloud Video Interop Solutions from Microsoft Partners
+# Cloud Video Interop Solutions from Microsoft Partners
 | Type | Title | Brand |
 | ----- | ----- | ----- |
-| URL | https://www.bluejeans.com/resources/product-video/bluejeans-gateway-microsoft-teams) | BlueJeans |
-| PDF guide | [Microsoft Teams Datasheet](https://github.com/EvgenyArtemyev/Partner-Learning-Plan-for-Microsoft-Teams/blob/master/18-112%20Microsoft%20Teams%20Datasheet.pdf) |  |
-| PDF guide | [BlueJeans - Admin Guide for Teams Integration](https://github.com/EvgenyArtemyev/Partner-Learning-Plan-for-Microsoft-Teams/blob/master/BlueJeans%20-%20Admin%20Guide%20for%20Teams%20Integration.pdf) |  |
-| PDF guide | [MS TEAMS Office 365 Calendar Setup.pdf](https://github.com/EvgenyArtemyev/Partner-Learning-Plan-for-Microsoft-Teams/blob/master/MS%20TEAMS%20Office%20365%20Calendar%20Setup.pdf) |  |
-| PDF guide | [MS TEAMS Office 365 Calendar Setup.pdf](https://github.com/EvgenyArtemyev/Partner-Learning-Plan-for-Microsoft-Teams/blob/master/MS%20TEAMS%20Requirements.pdf) |  |
-|  | []() |  |
-|  | []() |  |
-|  | []() |  |
-|  | []() |  |
-|  | []() |  |
-|  | []() |  |
-|  | []() |  |
-|  | []() |  |
-|  | []() |  |
-
+| URL | [bluejeans-gateway-microsoft-teams](https://www.bluejeans.com/resources/product-video/bluejeans-gateway-microsoft-teams) | BlueJeans |
+| PDF guide | [Microsoft Teams Datasheet](https://github.com/EvgenyArtemyev/Partner-Learning-Plan-for-Microsoft-Teams/blob/master/18-112%20Microsoft%20Teams%20Datasheet.pdf) | BlueJeans |
+| PDF guide | [BlueJeans - Admin Guide for Teams Integration](https://github.com/EvgenyArtemyev/Partner-Learning-Plan-for-Microsoft-Teams/blob/master/BlueJeans%20-%20Admin%20Guide%20for%20Teams%20Integration.pdf) | BlueJeans |
+| PDF guide | [MS TEAMS Office 365 Calendar Setup.pdf](https://github.com/EvgenyArtemyev/Partner-Learning-Plan-for-Microsoft-Teams/blob/master/MS%20TEAMS%20Office%20365%20Calendar%20Setup.pdf) | BlueJeans |
+| PDF guide | [MS TEAMS Office 365 Calendar Setup.pdf](https://github.com/EvgenyArtemyev/Partner-Learning-Plan-for-Microsoft-Teams/blob/master/MS%20TEAMS%20Requirements.pdf) | BlueJeans |
+|  | []() | Pexip |
+|  | []() | Pexip |
+|  | []() | Pexip |
+|  | []() | Pexip |
+|  | []() | Pexip |
+|  | []() | Pexip |
 
 
 # Licensing resources
