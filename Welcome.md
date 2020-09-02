@@ -91,7 +91,7 @@ It is required to use Partner Account to get access to the portal.
 | Giude and slides | [Live Events in Teams](https://cdx.transform.microsoft.com/experience-detail/d5318902-0736-4127-b80e-ef8d161123c1) |
 
 # Teams Meeting Room Devices
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Type | Title | Brand | language |
 | recording | [UNPACKING HP Elite Slice G2](https://www.youtube.com/watch?v=Fx2siXR7UtQ) |  |  |
 | recording | [Step 1: HP Elite Slice G2 -Attaching Video Ingest](https://www.youtube.com/watch?v=qODcIPSujQI) |  | English |
