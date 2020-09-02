@@ -90,6 +90,9 @@ It is required to use Partner Account to get access to the portal.
 | Giude | [Microsoft Teams Meetings Hero Demo](https://cdx.transform.microsoft.com/experience-detail/e4886da3-75ec-4584-ba4e-d5846d22b33d) |
 | Giude and slides | [Live Events in Teams](https://cdx.transform.microsoft.com/experience-detail/d5318902-0736-4127-b80e-ef8d161123c1) |
 
+# Teams Meeting Room Devices
+
+
 # Licensing resources
 | Type| Title| Description |
 | --- | --- | --- |
