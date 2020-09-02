@@ -69,7 +69,7 @@ These sessions are about Callings, Meetings, TMR and Live Events
 # Recordings of IT Pro Academy Microsoft Teams
 ### Набор тренингов для [ИТ ПРО аудитории по  Microsoft Teams](https://aka.ms/teamsacademy)
 
-| Type| Title| Video | Deck|
+| Type | Title | Video | Deck |
 | ------- | ------- | ------- | ------- |
 | Recording | Direct Routing Video 1: Planning for Direct Routing in Teams | [Видео](https://aka.ms/teams-dr-plan) | [Deck](https://aka.ms/teams-direct-routing-deck) |
 | Recording | Direct Routing Video 2: Configuring and Managing Direct Routing in Teams | [Видео](https://aka.ms/teams-dr-config) |  |
@@ -91,21 +91,24 @@ It is required to use Partner Account to get access to the portal.
 | Giude and slides | [Live Events in Teams](https://cdx.transform.microsoft.com/experience-detail/d5318902-0736-4127-b80e-ef8d161123c1) |
 
 # Teams Meeting Room Devices
-| Type | Title | Brand | language |
-| --- | --- | --- | --- |
-| recording | [UNPACKING HP Elite Slice G2](https://www.youtube.com/watch?v=Fx2siXR7UtQ) |  |  |
-| recording | [Step 1: HP Elite Slice G2 -Attaching Video Ingest](https://www.youtube.com/watch?v=qODcIPSujQI) |  | English |
-| recording | [Step 2: HP Elite Slice G2 Port Cover Installation](https://www.youtube.com/watch?v=29Z3UjOvcuU) |  | English |
+| Type | Title | Brand | Language |
+| ----- | ----- | ----- | ----- |
+| recording | [UNPACKING HP Elite Slice G2](https://www.youtube.com/watch?v=Fx2siXR7UtQ) | HP | English |
+| recording | [Step 1: HP Elite Slice G2 -Attaching Video Ingest](https://www.youtube.com/watch?v=qODcIPSujQI) | HP | English |
+| recording | [Step 2: HP Elite Slice G2 Port Cover Installation](https://www.youtube.com/watch?v=29Z3UjOvcuU) | HP | English |
 | recording | [Step 3: HP Elite Slice G2 Center of Room Control Attach](https://www.youtube.com/watch?v=iIjYtnV4lvk) |  | English |
-| recording | [Under-table installation with Slice G2 Audio Ready](https://www.youtube.com/watch?v=ViNbsAJOrJM) |  | English |
-| recording | [Connecting the Center Room Control - Slice for Meeting Rooms G2 | HP Elite Slice G2 | HP](https://www.youtube.com/watch?v=Nx8BwYF6LUE) |  | English |
-| recording | [Using the Center Room Control- Slice for Meeting Rooms G2 | HP Elite Slice G2 | HP](https://www.youtube.com/watch?v=xXwwHsz-ToY) |  | English |
-| recording | []() |  |  |
-| recording | []() |  |  |
-| recording | []() |  |  |
-| recording | []() |  |  |
-| recording | []() |  |  |
-| recording | []() |  |  |
+| recording | [Under-table installation with Slice G2 Audio Ready](https://www.youtube.com/watch?v=ViNbsAJOrJM) | HP | English |
+| recording | [Connecting the Center Room Control - Slice for Meeting Rooms G2 - HP Elite Slice G2](https://www.youtube.com/watch?v=Nx8BwYF6LUE) | HP | English |
+| recording | [Using the Center Room Control- Slice for Meeting Rooms G2 - HP Elite Slice G2](https://www.youtube.com/watch?v=xXwwHsz-ToY) | HP | English |
+
+Cloud Video Interop Solutions from Microsoft Partners
+| Type | Title | Brand |
+| URL | https://www.bluejeans.com/resources/product-video/bluejeans-gateway-microsoft-teams) | BlueJeans |
+| PDF guide | []() |  |
+| recording | []() |  |
+| recording | []() |  |
+| recording | []() |  |
+| recording | []() |  |
 
 
 
@@ -116,7 +119,7 @@ It is required to use Partner Account to get access to the portal.
 |Launchpad|[подбор лицензий и сбор предложения заказику](https://www.microsoft.com/microsoft-365/partners/launchpad/offer-builder)||
 
 # Additional resources
-| Type | Title|
+| Type | Title |
 | --- | --- |
 | Recordings | [Подготовка к MS-300: Configure and manage Teams](https://note.microsoft.com/CatalogueDisplayPage-SRDEM15229_CatalogDisplayPage1.html) |
 | Collection | [You’re on the Teams Calling & Meetings Track](https://www.microsoft.com/microsoft-365/partners/tech-hub/calling-meetings) |
