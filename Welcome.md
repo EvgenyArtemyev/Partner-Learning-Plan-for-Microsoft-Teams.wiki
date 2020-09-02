@@ -1,6 +1,6 @@
 Dear Partners!
 
-We prepared for the library. It will help you improve your technical skills in Microsoft Teams. You will find here a lot of materials, documents, webinars, handy resources, guidance for demonstration and offerings from Technical PreSale and Deployment Team (TPD).
+We prepared the library. It is intent to help you improve your technical skills in Microsoft Teams. You will find here a lot of materials, documents, webinars, handy resources, guidance for demonstration and offerings from Technical PreSale and Deployment Team (TPD).
 
 The main focus of the collection is on:
 * Calling
@@ -9,38 +9,98 @@ The main focus of the collection is on:
 
 ### All registered Partners get access to the resources. Although, some resources may be available for anyone.
 
-* [Individual Technical sessions delivered by Partner  Technical Consultants](https://github.com/EvgenyArtemyev/Partner-Learning-Plan-for-Microsoft-Teams/wiki/%D0%9F%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5-%D1%81%D0%B5%D1%81%D1%81%D0%B8%D0%B8)*;
-### Список доступных технический сессий-тренингов для Партнеров Microsoft
-
-| Тип  | Название | Ссылка на регистрацию | Язык |
+# [Individual Technical sessions for MAPS/Silver & gold Microsoft Partners delivered by Partner  Technical Consultants](https://github.com/EvgenyArtemyev/Partner-Learning-Plan-for-Microsoft-Teams/wiki/%D0%9F%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5-%D1%81%D0%B5%D1%81%D1%81%D0%B8%D0%B8)*;
+| Type | Title | Link to register | Language |
 | ------------- | ------------- | ------------- | ------------- |
-| Тренинг | Миграция из Skype for Business в Microsoft Teams | [aka.ms/TPDRU](https://aka.ms/TPDRU) | Русский |
-| Тренинг | Как работает гостевой и федеративный доступ в Microsoft Teams | [aka.ms/TPDRU](https://aka.ms/TPDRU) | Русский | 
-| Тренинг | Телефония в Microsoft Teams | [aka.ms/TPDRU](https://aka.ms/TPDRU) | Русский |
-| Тренинг | Архитектура Microsoft Teams | [aka.ms/TPDRU](https://aka.ms/TPDRU) | Русский |
-| Тренинг | Работа с собарниями в Microsoft Teams | [aka.ms/TPDRU](https://aka.ms/TPDRU) | Русский |
-| Тренинг | Техническое лицензирование Microsoft 365 | [aka.ms/TPDRU](https://aka.ms/TPDRU) | Русский |
-| Тренинг | Защита информации в Microsoft Teams | [aka.ms/TPDRU](https://aka.ms/TPDRU) | Русский |
-| Тренинг | Первые шаги при активации нового тенанта для заказчика | [aka.ms/TPDRU](https://aka.ms/TPDRU) | Русский |
+| training | Миграция из Skype for Business в Microsoft Teams | [aka.ms/TPDRU](https://aka.ms/TPDRU) | Русский |
+| training | Как работает гостевой и федеративный доступ в Microsoft Teams | [aka.ms/TPDRU](https://aka.ms/TPDRU) | Русский | 
+| training | Телефония в Microsoft Teams | [aka.ms/TPDRU](https://aka.ms/TPDRU) | Русский |
+| training | Архитектура Microsoft Teams | [aka.ms/TPDRU](https://aka.ms/TPDRU) | Русский |
+| training | Работа с собарниями в Microsoft Teams | [aka.ms/TPDRU](https://aka.ms/TPDRU) | Русский |
+| training | Техническое лицензирование Microsoft 365 | [aka.ms/TPDRU](https://aka.ms/TPDRU) | Русский |
+| training | Защита информации в Microsoft Teams | [aka.ms/TPDRU](https://aka.ms/TPDRU) | Русский |
+| training | Первые шаги при активации нового тенанта для заказчика | [aka.ms/TPDRU](https://aka.ms/TPDRU) | Русский |
 
-### Как запросить индивидуальную сессию от Консультанта Microsoft?
-* Требуется быть зарегистрированым Партнером со статусом MAPS, Silver или Gold. 
-* Для получения консультации необходимо перейти в [Partner Center](https://partner.microsoft.com/en-us/dashboard) под Партнерской учетной записью и заполнить форму в разделе Dashboard -> MPN -> Benefits -> Technical Benefits -> Technical PreSale & Deployment – Открыть новое обращение.
-* Инструкция как открыть обращение [доступна по ссылке](http://aka.ms/AdvHelp)
-* Короткая ссылка на страницу открытия обращения http://aka.ms/TPDRU 
-### В форме обращения нужно заполнить все поля.
-* В поле Title указать тему консультации,
-* в описании обозначить интересующие вопросы, 
-* В поле язык обязательно указать Русский. Тогда обращение придет в русскоязычную команду консультантов
-* Далее указать свои контакты и выбрать Teamwork и Teams в правом верхнем углу.
+### How to submit a request to get a session?
+* It is required to be a MAPS, Silver or Gold Microsoft Partner. 
+* The partner should go to [Partner Center](https://partner.microsoft.com/en-us/dashboard) via Partner Account and fill the form in the Dashboard -> MPN -> Benefits -> Technical Benefits -> Technical PreSale & Deployment – Submit a new request.
+* The guidance "How to find the "secret place" [is available here](http://aka.ms/AdvHelp)
+* The vanity url to the submission form is http://aka.ms/TPDMSForm
+All fields are required to fill.
+* In the "Title" field you should type the Topic of the delivery,
+* You can add additional question about the topic or point you are more interesting to listen to,
 
 
-* [Записи сессий с майского Microsoft Teams Calling & Meetings Boot-Camp 2020](https://github.com/EvgenyArtemyev/Partner-Learning-Plan-for-Microsoft-Teams/wiki/Microsoft-Teams-Calling-and-Meetings-On-Demand-Bootcamp). Всё только на английском;
-* [Записи сессий с ноябрьского Microsoft Ignite 2019.](https://github.com/EvgenyArtemyev/Partner-Learning-Plan-for-Microsoft-Teams/wiki/Microsoft-Ignite-2019-%D0%9D%D0%BE%D1%8F%D0%B1%D1%80%D1%8C) В основном на английском языке, но некоторые переведены на русский;
-* [Записи из IT Pro Academy Microsoft Teams](https://github.com/EvgenyArtemyev/Partner-Learning-Plan-for-Microsoft-Teams/wiki/IT-Pro-Academy-%D0%BF%D0%BE-Microsoft-Teams)
-* [Подготовка демонстраций](https://github.com/EvgenyArtemyev/Partner-Learning-Plan-for-Microsoft-Teams/wiki/%D0%9F%D1%80%D0%BE%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B4%D0%B5%D0%BC%D0%BE%D0%BD%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D0%B9)
-* [Лицензирование](https://github.com/EvgenyArtemyev/Partner-Learning-Plan-for-Microsoft-Teams/wiki/%D0%94%D0%B8%D1%86%D0%B5%D0%BD%D0%B7%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5)
-* [Дополнительные ресурсы](https://github.com/EvgenyArtemyev/Partner-Learning-Plan-for-Microsoft-Teams/wiki/%D0%94%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8B)
+# The recording of Microsoft Teams Calling & Meetings Boot-Camp 2020 (May).
+https://learning.eventbuilder.com/CallingAndMeetingsBootcamp
+| Type | Title | Language |
+| ------- | ------- | -------| 
+| Recording | [Day 1: Teams Architecture (M365v257-1)](https://learning.eventbuilder.com/event/24092) | English |
+| Recording  | [Day 2: Microsoft Teams Meetings (M365v258-2)](https://learning.eventbuilder.com/event/24167) | English |
+| Recording | [Day 2: Microsoft Teams Live Events (M365v258-3)](https://learning.eventbuilder.com/event/24168) | English |
+| Recording | [Day 2: Microsoft Teams Rooms and Devices (M365v258-4)](https://learning.eventbuilder.com/event/24169) | English |
+| Recording | [Day 3: Microsoft Teams Rooms Deployment and Configurations (M365v259-1)](https://learning.eventbuilder.com/event/24170) | English |
+| Recording | [Day 3: Microsoft Teams Rooms Management (M365v259-2)](https://learning.eventbuilder.com/event/24171) | English |
+| Recording | [Day 3: Microsoft Teams Rooms Tips and Troubleshooting (M365v259-3)](https://learning.eventbuilder.com/event/24172) | English |
+| Recording | [Day 4: Microsoft Teams Phone System (M365v260-1)](https://learning.eventbuilder.com/event/24173) | English |
+| Recording | [Day 4: Microsoft Teams Call Queues and Auto Attendants (M365v260-2)](https://learning.eventbuilder.com/event/24174) | English |
+| Recording | [Day 4: Microsoft Teams Direct Routing (M365v260-3)](https://learning.eventbuilder.com/event/24175) | English |
+| Recording | [Day 5: Microsoft Teams Voice Quality Reporting and Troubleshooting (M365v261-2)](https://learning.eventbuilder.com/event/24177) | English |
+| Recording | [Day 5: Skype for Business to Teams Upgrade (M365v261-1)](https://learning.eventbuilder.com/event/24176) | English |
 
-*Индивидуальные технические консультации от команды Технических консультнатов Партнеров доступны только для Партнеров Microsoft со статусами MAPS, Silver или Gold, независимо от типа компетенции.<br>
-Чтобы открыть обращение, перейдите по ссылке http://aka.ms/TPDRU 
+# Recordings of Microsoft Ignite 2019 (November).
+These sessions are about Callings, Meetings, TMR and Live Events
+| Type | Title |
+| -------| -------|
+| Recording | [Microsoft Teams architecture update](https://medius.studios.ms/video/asset/HIGHMP4/IG19-BRK3215) |
+| Recording | [Calling in Microsoft Teams](https://medius.studios.ms/video/asset/HIGHMP4/IG19-VCE10) |
+| Recording | [Contact centers and Microsoft Teams](https://medius.studios.ms/video/asset/HIGHMP4/IG19-VCE50) |
+| Recording | [Designing your path from Skype for Business to Teams: Start Here!](https://medius.studios.ms/video/asset/HIGHMP4/IG19-TMS30) |
+| Recording | [Get the most out of meetings with Microsoft Teams](https://medius.studios.ms/video/asset/HIGHMP4/IG19-MTG10) |
+| Recording | [Host large scale town halls, webinars, and meetings with up to 10,000 attendees with Microsoft Teams live events](https://medius.studios.ms/video/asset/HIGHMP4/IG19-MTG50) |
+| Recording | [How to select the right Microsoft Teams device across different space types](https://medius.studios.ms/video/asset/HIGHMP4/IG19-THR2198) |
+| Recording | [Learn about new, innovative and intelligent devices for Microsoft Teams](https://medius.studios.ms/video/asset/HIGHMP4/IG19-BRK3261) |
+| Recording | [Compliance Recording and Microsoft Teams](https://myignite.techcommunity.microsoft.com/sessions/83184?source=sessions)
+| Recording | [Microsoft Teams demonstration](https://medius.studios.ms/video/asset/HIGHMP4/IG19-THR1066) |
+| Recording | [Microsoft Teams Phones and Peripherals for enhanced meeting and calling experiences](https://medius.studios.ms/video/asset/HIGHMP4/IG19-BRK2198) |
+| Recording | [Microsoft Teams Rooms deployment for an inclusive and enhanced meeting room](https://medius.studios.ms/video/asset/HIGHMP4/IG19-MTG30) |
+| Recording | [Plan and implement a successful upgrade from Skype for Business to Microsoft Teams](https://medius.studios.ms/video/asset/HIGHMP4/IG19-BRK3232) |
+
+# Recordings of IT Pro Academy Microsoft Teams
+### Набор тренингов для [ИТ ПРО аудитории по  Microsoft Teams](https://aka.ms/teamsacademy)
+
+| Type| Title| Video | Deck|
+| ------- | ------- | ------- | ------- |
+| Recording | Direct Routing Video 1: Planning for Direct Routing in Teams | [Видео](https://aka.ms/teams-dr-plan) | [Deck](https://aka.ms/teams-direct-routing-deck) |
+| Recording | Direct Routing Video 2: Configuring and Managing Direct Routing in Teams | [Видео](https://aka.ms/teams-dr-config) |  |
+| Recording | Direct Routing Video 3: Migrating to Direct Routing in Teams | [Видео](https://aka.ms/teams-dr-migrate) |  | English | 
+| Recording | Upgrade from Skype for Business to Teams Video 1: Introduction to Upgrade | [Видео](https://aka.ms/teams-upgrade-intro) | [Deck](https://aka.ms/teams-upgrade-deck) |
+| Recording | Upgrade from Skype for Business to Teams Video 2: Plan your upgrade | [Видео](https://aka.ms/teams-upgrade-plan) |  |
+| Recording | Upgrade from Skype for Business to Teams Video 3: Coexistence and Interoperability | [Видео](https://aka.ms/teams-upgrade-coexistence-interop) |  |
+| Recording | Upgrade from Skype for Business to Teams Video 4: Administrator experience | [Видео](https://aka.ms/teams-upgrade-admin) |  |
+
+# Resources for making demonstrations
+You will find here list of guides. To make the demo happens you need to get start Microsoft 365 Hero Demo tenant on the CDX portal. https://cdx.transform.microsoft.com.
+It is required to use Partner Account to get access to the portal.
+
+| Type | Title|
+| ------- | ------- |
+| Giude | [Microsoft Teams Calling - IT Pro](https://cdx.transform.microsoft.com/experience-detail/9d78f068-8e78-4aca-abe7-052ec77ac4e7) |
+| Giude and slides | [Microsoft 365 Business Voice (US)](https://cdx.transform.microsoft.com/experience-detail/8638016f-749b-41cb-9f56-697f8945eb56) |
+| Giude | [Microsoft Teams Meetings Hero Demo](https://cdx.transform.microsoft.com/experience-detail/e4886da3-75ec-4584-ba4e-d5846d22b33d) |
+| Giude and slides | [Live Events in Teams](https://cdx.transform.microsoft.com/experience-detail/d5318902-0736-4127-b80e-ef8d161123c1) |
+
+# Licensing resources
+| Type| Title| Description |
+| --- | --- | --- |
+| Wiki | [Well structured tables of all  M365 plans](https://github.com/EvgenyArtemyev/Licensing)||
+|Launchpad|[подбор лицензий и сбор предложения заказику](https://www.microsoft.com/microsoft-365/partners/launchpad/offer-builder)||
+
+# Additional resources
+| Type | Title|
+| --- | --- |
+| Recordings | [Подготовка к MS-300: Configure and manage Teams](https://note.microsoft.com/CatalogueDisplayPage-SRDEM15229_CatalogDisplayPage1.html) |
+| Collection | [You’re on the Teams Calling & Meetings Track](https://www.microsoft.com/microsoft-365/partners/tech-hub/calling-meetings) |
+| Portal | [Microsoft 365 Technical Readiness Hub](https://www.microsoft.com/microsoft-365/partners/tech-hub/) |
+| Portal | [https://www.microsoft.com/microsoft-365/partners/partner-marketing-toolkit](https://www.microsoft.com/microsoft-365/partners/partner-marketing-toolkit) |
+| Portal | [https://www.microsoft.com/microsoft-365/partners/resources?filters=teamwork](https://www.microsoft.com/microsoft-365/partners/resources?filters=teamwork) |
