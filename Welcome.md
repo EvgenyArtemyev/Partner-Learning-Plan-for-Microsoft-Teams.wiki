@@ -96,7 +96,7 @@ It is required to use Partner Account to get access to the portal.
 | Video | [UNPACKING HP Elite Slice G2](https://www.youtube.com/watch?v=Fx2siXR7UtQ) | HP | English |
 | Video | [Step 1: HP Elite Slice G2 -Attaching Video Ingest](https://www.youtube.com/watch?v=qODcIPSujQI) | HP | English |
 | Video | [Step 2: HP Elite Slice G2 Port Cover Installation](https://www.youtube.com/watch?v=29Z3UjOvcuU) | HP | English |
-| Video | [Step 3: HP Elite Slice G2 Center of Room Control Attach](https://www.youtube.com/watch?v=iIjYtnV4lvk) |  | English |
+| Video | [Step 3: HP Elite Slice G2 Center of Room Control Attach](https://www.youtube.com/watch?v=iIjYtnV4lvk) | HP | English |
 | Video | [Under-table installation with Slice G2 Audio Ready](https://www.youtube.com/watch?v=ViNbsAJOrJM) | HP | English |
 | Video | [Connecting the Center Room Control - Slice for Meeting Rooms G2 - HP Elite Slice G2](https://www.youtube.com/watch?v=Nx8BwYF6LUE) | HP | English |
 | Video | [Using the Center Room Control- Slice for Meeting Rooms G2 - HP Elite Slice G2](https://www.youtube.com/watch?v=xXwwHsz-ToY) | HP | English |
@@ -117,8 +117,8 @@ It is required to use Partner Account to get access to the portal.
 | PDF guide | [BlueJeans - Admin Guide for Teams Integration](https://github.com/EvgenyArtemyev/Partner-Learning-Plan-for-Microsoft-Teams/blob/master/BlueJeans%20-%20Admin%20Guide%20for%20Teams%20Integration.pdf) | BlueJeans |
 | PDF guide | [MS TEAMS Office 365 Calendar Setup.pdf](https://github.com/EvgenyArtemyev/Partner-Learning-Plan-for-Microsoft-Teams/blob/master/MS%20TEAMS%20Office%20365%20Calendar%20Setup.pdf) | BlueJeans |
 | PDF guide | [MS TEAMS Office 365 Calendar Setup.pdf](https://github.com/EvgenyArtemyev/Partner-Learning-Plan-for-Microsoft-Teams/blob/master/MS%20TEAMS%20Requirements.pdf) | BlueJeans |
-|  | []() | Pexip |
-|  | []() | Pexip |
+| Guides | [Integrating Microsoft Teams with Pexip Infinity](https://docs.pexip.com/admin/integrate_teams.htm) | Pexip |
+| Portal | [Video Conferencing Solutions for Microsoft](https://www.pexip.com/microsoft-interoperability) | Pexip |
 |  | []() | Pexip |
 |  | []() | Pexip |
 |  | []() | Pexip |
