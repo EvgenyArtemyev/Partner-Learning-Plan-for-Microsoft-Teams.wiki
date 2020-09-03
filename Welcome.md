@@ -68,8 +68,8 @@ It is required to use Partner Account to get access to the portal and demos.
 | Guide and slides | [Microsoft 365 Business Voice (US)](https://cdx.transform.microsoft.com/experience-detail/8638016f-749b-41cb-9f56-697f8945eb56) | English |
 | Guide | [Microsoft Teams Meetings Hero Demo](https://cdx.transform.microsoft.com/experience-detail/e4886da3-75ec-4584-ba4e-d5846d22b33d) | English |
 | Guide and slides | [Live Events in Teams](https://cdx.transform.microsoft.com/experience-detail/d5318902-0736-4127-b80e-ef8d161123c1) | English |
-| Interactive guide | Transform your meetings with Microsoft Teams http://aka.ms/MicrosoftTeamsRoomsDemo | English |
-| Demo video | Transform every meeting with Microsoft Teams Rooms http://aka.ms/MicrosoftTeamsRoomsVideo | English |
+| Interactive guide | Transform your meetings with Microsoft Teams<br>http://aka.ms/MicrosoftTeamsRoomsDemo | English |
+| Demo video | Transform every meeting with Microsoft Teams Rooms<br>http://aka.ms/MicrosoftTeamsRoomsVideo | English |
 |  | []() |  |
 
 # Teams Meeting Room Devices
