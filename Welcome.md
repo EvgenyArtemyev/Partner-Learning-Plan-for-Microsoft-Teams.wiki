@@ -124,17 +124,17 @@ It is required to use Partner Account to get access to the portal and demos.
 | Portal | [https://www.microsoft.com/microsoft-365/partners/partner-marketing-toolkit](https://www.microsoft.com/microsoft-365/partners/partner-marketing-toolkit) |
 | Portal | [https://www.microsoft.com/microsoft-365/partners/resources?filters=teamwork](https://www.microsoft.com/microsoft-365/partners/resources?filters=teamwork) |
 
-# Individual Technical sessions for MAPS/Silver & gold Microsoft Partners delivered by Partner  Technical Consultants*;
-| Type | Title | Link to register | Language |
-| ------------- | ------------- | ------------- | ------------- |
-| training | Миграция из Skype for Business в Microsoft Teams | [aka.ms/TPDRU](https://aka.ms/TPDRU) | Русский |
-| training | Как работает гостевой и федеративный доступ в Microsoft Teams | [aka.ms/TPDRU](https://aka.ms/TPDRU) | Русский | 
-| training | Телефония в Microsoft Teams | [aka.ms/TPDRU](https://aka.ms/TPDRU) | Русский |
-| training | Архитектура Microsoft Teams | [aka.ms/TPDRU](https://aka.ms/TPDRU) | Русский |
-| training | Работа с собарниями в Microsoft Teams | [aka.ms/TPDRU](https://aka.ms/TPDRU) | Русский |
-| training | Техническое лицензирование Microsoft 365 | [aka.ms/TPDRU](https://aka.ms/TPDRU) | Русский |
-| training | Защита информации в Microsoft Teams | [aka.ms/TPDRU](https://aka.ms/TPDRU) | Русский |
-| training | Первые шаги при активации нового тенанта для заказчика | [aka.ms/TPDRU](https://aka.ms/TPDRU) | Русский |
+# Individual Technical sessions for MAPS/Silver & Gold Microsoft Partners delivered by Microsoft Partner Technical Consultants*;
+| Type | Title | Link to register |
+| ------------- | ------------- | ------------- |
+| Training | Migration from Skype for Business to Microsoft Teams | [aka.ms/TPDRU](https://aka.ms/TPDRU) |
+| Training | How work Federated and Guest access in Microsoft Teams | [aka.ms/TPDRU](https://aka.ms/TPDRU) |
+| Training | Calling in Microsoft Teams | [aka.ms/TPDRU](https://aka.ms/TPDRU) |
+| Training | Architecture of Microsoft Teams | [aka.ms/TPDRU](https://aka.ms/TPDRU) |
+| Training | How to work with Microsoft Teams | [aka.ms/TPDRU](https://aka.ms/TPDRU) |
+| Training | Technical Licensing of Microsoft 365 | [aka.ms/TPDRU](https://aka.ms/TPDRU) |
+| Training | Information Protection in Microsoft Teams | [aka.ms/TPDRU](https://aka.ms/TPDRU) |
+| Training | How to activate new Tenant for a customer and Microsoft Teams | [aka.ms/TPDRU](https://aka.ms/TPDRU) |
 
 ### How to submit a request to get a session?
 * It is required to be a MAPS, Silver or Gold Microsoft Partner. 
@@ -143,4 +143,4 @@ It is required to use Partner Account to get access to the portal and demos.
 * The vanity url to the submission form is http://aka.ms/TPDMSForm
 All fields are required to fill.
 * In the "Title" field you should type the Topic of the delivery,
-* You can add additional question about the topic or point you are more interesting to listen to,
+* You can add additional question about the topic or point you are more interesting to listen to
