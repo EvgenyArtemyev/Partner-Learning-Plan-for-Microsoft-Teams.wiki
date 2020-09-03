@@ -124,7 +124,7 @@ It is required to use Partner Account to get access to the portal and demos.
 | Portal | [https://www.microsoft.com/microsoft-365/partners/partner-marketing-toolkit](https://www.microsoft.com/microsoft-365/partners/partner-marketing-toolkit) |
 | Portal | [https://www.microsoft.com/microsoft-365/partners/resources?filters=teamwork](https://www.microsoft.com/microsoft-365/partners/resources?filters=teamwork) |
 
-# [Individual Technical sessions for MAPS/Silver & gold Microsoft Partners delivered by Partner  Technical Consultants](https://github.com/EvgenyArtemyev/Partner-Learning-Plan-for-Microsoft-Teams/wiki/%D0%9F%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5-%D1%81%D0%B5%D1%81%D1%81%D0%B8%D0%B8)*;
+# Individual Technical sessions for MAPS/Silver & gold Microsoft Partners delivered by Partner  Technical Consultants*;
 | Type | Title | Link to register | Language |
 | ------------- | ------------- | ------------- | ------------- |
 | training | Миграция из Skype for Business в Microsoft Teams | [aka.ms/TPDRU](https://aka.ms/TPDRU) | Русский |
