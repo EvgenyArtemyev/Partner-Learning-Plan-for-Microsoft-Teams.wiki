@@ -70,7 +70,6 @@ It is required to use Partner Account to get access to the portal and demos.
 | Guide and slides | [Live Events in Teams](https://cdx.transform.microsoft.com/experience-detail/d5318902-0736-4127-b80e-ef8d161123c1) | English |
 | Interactive guide | Transform your meetings with Microsoft Teams http://aka.ms/MicrosoftTeamsRoomsDemo | English |
 | Demo video | Transform every meeting with Microsoft Teams Rooms http://aka.ms/MicrosoftTeamsRoomsVideo | English |
-| Demo video | [Преобразите свои собрания с комнатами Microsoft Teams](https://www.youtube.com/watch?v=3mzA87gksp0) | Русский |
 |  | []() |  |
 
 # Teams Meeting Room Devices
@@ -84,10 +83,7 @@ It is required to use Partner Account to get access to the portal and demos.
 | Video | [Under-table installation with Slice G2 Audio Ready](https://www.youtube.com/watch?v=ViNbsAJOrJM) | HP | English |
 | Video | [Connecting the Center Room Control - Slice for Meeting Rooms G2 - HP Elite Slice G2](https://www.youtube.com/watch?v=Nx8BwYF6LUE) | HP | English |
 | Video | [Using the Center Room Control- Slice for Meeting Rooms G2 - HP Elite Slice G2](https://www.youtube.com/watch?v=xXwwHsz-ToY) | HP | English |
-| Portal | [LOGITECH + MICROSOFT](https://www.logitech.com/ru-ru/video-collaboration/partners/microsoft.html) | Logitech | Русский |
-| Video | [Описание оборудования](https://drive.google.com/file/d/1C76pUbKRapy988ANb9DvYCsifMLMJxeB/view) | Logitech | Русский |
 | Guide | [Room Solutions Configuration Guide](https://www.logitech.com/en-us/video-collaboration/products/tap/tap-installation-guide/microsoft.html ) | Logitech |
-| Guide | [Logitech Room Solutions for Microsoft Teams Rooms Datasheet Web RU](https://github.com/EvgenyArtemyev/Partner-Learning-Plan-for-Microsoft-Teams/blob/master/Logitech%20Room%20Solutions%20for%20Microsoft%20Teams%20Rooms%20Datasheet%20Web%20RU%20(1).pdf) | Logitech |  |
 |  | []() | Yealink |  |
 |  | []() | Crestron |  |
 |  | []() | Poly |  |
@@ -108,6 +104,10 @@ It is required to use Partner Account to get access to the portal and demos.
 |  | []() |  |
 |  | []() |  |
 
+# Direct Routing
+| Type| Title| Description |
+| --- | --- | --- |
+| XXX | [XXX](https://github.com/EvgenyArtemyev/Licensing)|  |
 
 # Licensing resources
 | Type| Title| Description |
