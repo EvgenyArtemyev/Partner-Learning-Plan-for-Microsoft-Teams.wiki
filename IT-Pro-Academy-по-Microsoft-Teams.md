@@ -9,3 +9,4 @@
 | Запись | Upgrade from Skype for Business to Teams Video 2: Plan your upgrade | [Видео](https://aka.ms/teams-upgrade-plan) |  | English | 
 | Запись | Upgrade from Skype for Business to Teams Video 3: Coexistence and Interoperability | [Видео](https://aka.ms/teams-upgrade-coexistence-interop) |  | English | 
 | Запись | Upgrade from Skype for Business to Teams Video 4: Administrator experience | [Видео](https://aka.ms/teams-upgrade-admin) |  | English | 
+| Video | Live Events | [Видео](https://aka.ms/teams-live-events-session) | [Deck](https://aka.ms/teams-live-events-deck) | English |
