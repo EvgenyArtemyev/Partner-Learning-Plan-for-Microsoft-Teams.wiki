@@ -11,10 +11,10 @@
 | Video | [Under-table installation with Slice G2 Audio Ready](https://www.youtube.com/watch?v=ViNbsAJOrJM) | HP | English |
 | Video | [Connecting the Center Room Control - Slice for Meeting Rooms G2 - HP Elite Slice G2](https://www.youtube.com/watch?v=Nx8BwYF6LUE) | HP | English |
 | Video | [Using the Center Room Control- Slice for Meeting Rooms G2 - HP Elite Slice G2](https://www.youtube.com/watch?v=xXwwHsz-ToY) | HP | English |
-| Portal | [LOGITECH + MICROSOFT](https://www.logitech.com/ru-ru/video-collaboration/partners/microsoft.html) | Logitech | Русский |
-| Video | [Описание оборудования](https://drive.google.com/file/d/1C76pUbKRapy988ANb9DvYCsifMLMJxeB/view) | Logitech | Русский |
+| <b>Portal | <b>[LOGITECH + MICROSOFT](https://www.logitech.com/ru-ru/video-collaboration/partners/microsoft.html) | <b>Logitech | <b>Русский |
+| <b>Video | <b>[Описание оборудования](https://drive.google.com/file/d/1C76pUbKRapy988ANb9DvYCsifMLMJxeB/view) | <b>Logitech | <b>Русский |
 | Guide | [Room Solutions Configuration Guide](https://www.logitech.com/en-us/video-collaboration/products/tap/tap-installation-guide/microsoft.html ) | Logitech | English |
-| Guide | [Logitech Room Solutions for Microsoft Teams Rooms Datasheet Web RU](https://github.com/EvgenyArtemyev/Partner-Learning-Plan-for-Microsoft-Teams/blob/master/Logitech%20Room%20Solutions%20for%20Microsoft%20Teams%20Rooms%20Datasheet%20Web%20RU%20(1).pdf) | Logitech | Русский |
+| <b>Guide | <b>[Logitech Room Solutions for Microsoft Teams Rooms Datasheet Web RU](https://github.com/EvgenyArtemyev/Partner-Learning-Plan-for-Microsoft-Teams/blob/master/Logitech%20Room%20Solutions%20for%20Microsoft%20Teams%20Rooms%20Datasheet%20Web%20RU%20(1).pdf) | <b>Logitech | <b>Русский |
 |  | []() | Yealink |  |
 |  | []() | Crestron |  |
 |  | []() | Poly |  |
