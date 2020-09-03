@@ -85,14 +85,19 @@ It is required to use Partner Account to get access to the portal.
 
 | Type | Title|
 | ------- | ------- |
-| Giude | [Microsoft Teams Calling - IT Pro](https://cdx.transform.microsoft.com/experience-detail/9d78f068-8e78-4aca-abe7-052ec77ac4e7) |
-| Giude and slides | [Microsoft 365 Business Voice (US)](https://cdx.transform.microsoft.com/experience-detail/8638016f-749b-41cb-9f56-697f8945eb56) |
-| Giude | [Microsoft Teams Meetings Hero Demo](https://cdx.transform.microsoft.com/experience-detail/e4886da3-75ec-4584-ba4e-d5846d22b33d) |
-| Giude and slides | [Live Events in Teams](https://cdx.transform.microsoft.com/experience-detail/d5318902-0736-4127-b80e-ef8d161123c1) |
+| Guide | [Microsoft Teams Calling - IT Pro](https://cdx.transform.microsoft.com/experience-detail/9d78f068-8e78-4aca-abe7-052ec77ac4e7) |
+| Guide and slides | [Microsoft 365 Business Voice (US)](https://cdx.transform.microsoft.com/experience-detail/8638016f-749b-41cb-9f56-697f8945eb56) |
+| Guide | [Microsoft Teams Meetings Hero Demo](https://cdx.transform.microsoft.com/experience-detail/e4886da3-75ec-4584-ba4e-d5846d22b33d) |
+| Guide and slides | [Live Events in Teams](https://cdx.transform.microsoft.com/experience-detail/d5318902-0736-4127-b80e-ef8d161123c1) |
+| Interactive guide | Transform your meetings with Microsoft Teams http://aka.ms/MicrosoftTeamsRoomsDemo |
+| Demo video | Transform every meeting with Microsoft Teams Rooms http://aka.ms/MicrosoftTeamsRoomsVideo |
+|  | []() |
+|  | []() |
 
 # Teams Meeting Room Devices
 | Type | Title | Brand | Language |
 | ----- | ----- | ----- | ----- |
+| Catalog | Device Showcase http://aka.ms/TeamsDevices | all | English |
 | Video | [UNPACKING HP Elite Slice G2](https://www.youtube.com/watch?v=Fx2siXR7UtQ) | HP | English |
 | Video | [Step 1: HP Elite Slice G2 -Attaching Video Ingest](https://www.youtube.com/watch?v=qODcIPSujQI) | HP | English |
 | Video | [Step 2: HP Elite Slice G2 Port Cover Installation](https://www.youtube.com/watch?v=29Z3UjOvcuU) | HP | English |
@@ -101,13 +106,13 @@ It is required to use Partner Account to get access to the portal.
 | Video | [Connecting the Center Room Control - Slice for Meeting Rooms G2 - HP Elite Slice G2](https://www.youtube.com/watch?v=Nx8BwYF6LUE) | HP | English |
 | Video | [Using the Center Room Control- Slice for Meeting Rooms G2 - HP Elite Slice G2](https://www.youtube.com/watch?v=xXwwHsz-ToY) | HP | English |
 | Portal | [LOGITECH + MICROSOFT](https://www.logitech.com/ru-ru/video-collaboration/partners/microsoft.html) | Logitech | Русский |
-| Video | [Оисание оборудования](https://drive.google.com/file/d/1C76pUbKRapy988ANb9DvYCsifMLMJxeB/view) | Logitech | Русский |
+| Video | [Описание оборудования](https://drive.google.com/file/d/1C76pUbKRapy988ANb9DvYCsifMLMJxeB/view) | Logitech | Русский |
 | Guide | [Room Solutions Configuration Guide](https://www.logitech.com/en-us/video-collaboration/products/tap/tap-installation-guide/microsoft.html ) | Logitech |
-|  | []() | Logitech |
-|  | []() | Yealink |
-|  | []() | Crestron |
-|  | []() | Poly |
-|  | []() | Lenovo |
+| Guide | []() | Logitech |  |
+|  | []() | Yealink |  |
+|  | []() | Crestron |  |
+|  | []() | Poly |  |
+|  | []() | Lenovo |  |
 
 # Cloud Video Interop Solutions by Microsoft Partners
 | Type | Title | Brand |
