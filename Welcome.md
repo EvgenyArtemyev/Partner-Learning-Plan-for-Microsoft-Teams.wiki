@@ -7,7 +7,7 @@ The main focus of the collection is on:
 * Meetings and Teams Meeting Room Devices
 * Live Events
 
-### All registered Partners get access to the resources. Although, some resources may be available for anyone.
+### All registered Partners have access to the all resources. Although, some resources may be available for anyone.
 
 # [Individual Technical sessions for MAPS/Silver & gold Microsoft Partners delivered by Partner  Technical Consultants](https://github.com/EvgenyArtemyev/Partner-Learning-Plan-for-Microsoft-Teams/wiki/%D0%9F%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5-%D1%81%D0%B5%D1%81%D1%81%D0%B8%D0%B8)*;
 | Type | Title | Link to register | Language |
@@ -31,53 +31,53 @@ All fields are required to fill.
 * You can add additional question about the topic or point you are more interesting to listen to,
 
 
-# The recording of Microsoft Teams Calling & Meetings Boot-Camp 2020 (May).
+# The recordings of Microsoft Teams Calling & Meetings Boot-Camp 2020 (May).
 https://learning.eventbuilder.com/CallingAndMeetingsBootcamp
 | Type | Title | Language |
 | ------- | ------- | -------| 
-| Recording | [Day 1: Teams Architecture (M365v257-1)](https://learning.eventbuilder.com/event/24092) | English |
-| Recording  | [Day 2: Microsoft Teams Meetings (M365v258-2)](https://learning.eventbuilder.com/event/24167) | English |
-| Recording | [Day 2: Microsoft Teams Live Events (M365v258-3)](https://learning.eventbuilder.com/event/24168) | English |
-| Recording | [Day 2: Microsoft Teams Rooms and Devices (M365v258-4)](https://learning.eventbuilder.com/event/24169) | English |
-| Recording | [Day 3: Microsoft Teams Rooms Deployment and Configurations (M365v259-1)](https://learning.eventbuilder.com/event/24170) | English |
-| Recording | [Day 3: Microsoft Teams Rooms Management (M365v259-2)](https://learning.eventbuilder.com/event/24171) | English |
-| Recording | [Day 3: Microsoft Teams Rooms Tips and Troubleshooting (M365v259-3)](https://learning.eventbuilder.com/event/24172) | English |
-| Recording | [Day 4: Microsoft Teams Phone System (M365v260-1)](https://learning.eventbuilder.com/event/24173) | English |
-| Recording | [Day 4: Microsoft Teams Call Queues and Auto Attendants (M365v260-2)](https://learning.eventbuilder.com/event/24174) | English |
-| Recording | [Day 4: Microsoft Teams Direct Routing (M365v260-3)](https://learning.eventbuilder.com/event/24175) | English |
-| Recording | [Day 5: Microsoft Teams Voice Quality Reporting and Troubleshooting (M365v261-2)](https://learning.eventbuilder.com/event/24177) | English |
-| Recording | [Day 5: Skype for Business to Teams Upgrade (M365v261-1)](https://learning.eventbuilder.com/event/24176) | English |
+| Video | [Day 1: Teams Architecture (M365v257-1)](https://learning.eventbuilder.com/event/24092) | English |
+| Video | [Day 2: Microsoft Teams Meetings (M365v258-2)](https://learning.eventbuilder.com/event/24167) | English |
+| Video | [Day 2: Microsoft Teams Live Events (M365v258-3)](https://learning.eventbuilder.com/event/24168) | English |
+| Video | [Day 2: Microsoft Teams Rooms and Devices (M365v258-4)](https://learning.eventbuilder.com/event/24169) | English |
+| Video | [Day 3: Microsoft Teams Rooms Deployment and Configurations (M365v259-1)](https://learning.eventbuilder.com/event/24170) | English |
+| Video | [Day 3: Microsoft Teams Rooms Management (M365v259-2)](https://learning.eventbuilder.com/event/24171) | English |
+| Video | [Day 3: Microsoft Teams Rooms Tips and Troubleshooting (M365v259-3)](https://learning.eventbuilder.com/event/24172) | English |
+| Video | [Day 4: Microsoft Teams Phone System (M365v260-1)](https://learning.eventbuilder.com/event/24173) | English |
+| Video | [Day 4: Microsoft Teams Call Queues and Auto Attendants (M365v260-2)](https://learning.eventbuilder.com/event/24174) | English |
+| Video | [Day 4: Microsoft Teams Direct Routing (M365v260-3)](https://learning.eventbuilder.com/event/24175) | English |
+| Video | [Day 5: Microsoft Teams Voice Quality Reporting and Troubleshooting (M365v261-2)](https://learning.eventbuilder.com/event/24177) | English |
+| Video | [Day 5: Skype for Business to Teams Upgrade (M365v261-1)](https://learning.eventbuilder.com/event/24176) | English |
 
-# Recordings of Microsoft Ignite 2019 (November).
+# The Recordings of Microsoft Ignite 2019 (November).
 These sessions are about Callings, Meetings, Team Meeting Room devices, and Live Events
 | Type | Title |
 | -------| -------|
-| Recording | [Microsoft Teams architecture update](https://medius.studios.ms/video/asset/HIGHMP4/IG19-BRK3215) |
-| Recording | [Calling in Microsoft Teams](https://medius.studios.ms/video/asset/HIGHMP4/IG19-VCE10) |
-| Recording | [Contact centers and Microsoft Teams](https://medius.studios.ms/video/asset/HIGHMP4/IG19-VCE50) |
-| Recording | [Designing your path from Skype for Business to Teams: Start Here!](https://medius.studios.ms/video/asset/HIGHMP4/IG19-TMS30) |
-| Recording | [Get the most out of meetings with Microsoft Teams](https://medius.studios.ms/video/asset/HIGHMP4/IG19-MTG10) |
-| Recording | [Host large scale town halls, webinars, and meetings with up to 10,000 attendees with Microsoft Teams live events](https://medius.studios.ms/video/asset/HIGHMP4/IG19-MTG50) |
-| Recording | [How to select the right Microsoft Teams device across different space types](https://medius.studios.ms/video/asset/HIGHMP4/IG19-THR2198) |
-| Recording | [Learn about new, innovative and intelligent devices for Microsoft Teams](https://medius.studios.ms/video/asset/HIGHMP4/IG19-BRK3261) |
-| Recording | [Compliance Recording and Microsoft Teams](https://myignite.techcommunity.microsoft.com/sessions/83184?source=sessions)
-| Recording | [Microsoft Teams demonstration](https://medius.studios.ms/video/asset/HIGHMP4/IG19-THR1066) |
-| Recording | [Microsoft Teams Phones and Peripherals for enhanced meeting and calling experiences](https://medius.studios.ms/video/asset/HIGHMP4/IG19-BRK2198) |
-| Recording | [Microsoft Teams Rooms deployment for an inclusive and enhanced meeting room](https://medius.studios.ms/video/asset/HIGHMP4/IG19-MTG30) |
-| Recording | [Plan and implement a successful upgrade from Skype for Business to Microsoft Teams](https://medius.studios.ms/video/asset/HIGHMP4/IG19-BRK3232) |
+| Video | [Microsoft Teams architecture update](https://medius.studios.ms/video/asset/HIGHMP4/IG19-BRK3215) |
+| Video | [Calling in Microsoft Teams](https://medius.studios.ms/video/asset/HIGHMP4/IG19-VCE10) |
+| Video | [Contact centers and Microsoft Teams](https://medius.studios.ms/video/asset/HIGHMP4/IG19-VCE50) |
+| Video | [Designing your path from Skype for Business to Teams: Start Here!](https://medius.studios.ms/video/asset/HIGHMP4/IG19-TMS30) |
+| Video | [Get the most out of meetings with Microsoft Teams](https://medius.studios.ms/video/asset/HIGHMP4/IG19-MTG10) |
+| Video | [Host large scale town halls, webinars, and meetings with up to 10,000 attendees with Microsoft Teams live events](https://medius.studios.ms/video/asset/HIGHMP4/IG19-MTG50) |
+| Video | [How to select the right Microsoft Teams device across different space types](https://medius.studios.ms/video/asset/HIGHMP4/IG19-THR2198) |
+| Video | [Learn about new, innovative and intelligent devices for Microsoft Teams](https://medius.studios.ms/video/asset/HIGHMP4/IG19-BRK3261) |
+| Video | [Compliance Recording and Microsoft Teams](https://myignite.techcommunity.microsoft.com/sessions/83184?source=sessions)
+| Video | [Microsoft Teams demonstration](https://medius.studios.ms/video/asset/HIGHMP4/IG19-THR1066) |
+| Video | [Microsoft Teams Phones and Peripherals for enhanced meeting and calling experiences](https://medius.studios.ms/video/asset/HIGHMP4/IG19-BRK2198) |
+| Video | [Microsoft Teams Rooms deployment for an inclusive and enhanced meeting room](https://medius.studios.ms/video/asset/HIGHMP4/IG19-MTG30) |
+| Video | [Plan and implement a successful upgrade from Skype for Business to Microsoft Teams](https://medius.studios.ms/video/asset/HIGHMP4/IG19-BRK3232) |
 
 # Recordings of IT Pro Academy Microsoft Teams
 ### Набор тренингов для [ИТ ПРО аудитории по  Microsoft Teams](https://aka.ms/teamsacademy)
 
 | Type | Title | Video | Deck |
 | ------- | ------- | ------- | ------- |
-| Recording | Direct Routing Video 1: Planning for Direct Routing in Teams | [Видео](https://aka.ms/teams-dr-plan) | [Deck](https://aka.ms/teams-direct-routing-deck) |
-| Recording | Direct Routing Video 2: Configuring and Managing Direct Routing in Teams | [Видео](https://aka.ms/teams-dr-config) |  |
-| Recording | Direct Routing Video 3: Migrating to Direct Routing in Teams | [Видео](https://aka.ms/teams-dr-migrate) |  | English | 
-| Recording | Upgrade from Skype for Business to Teams Video 1: Introduction to Upgrade | [Видео](https://aka.ms/teams-upgrade-intro) | [Deck](https://aka.ms/teams-upgrade-deck) |
-| Recording | Upgrade from Skype for Business to Teams Video 2: Plan your upgrade | [Видео](https://aka.ms/teams-upgrade-plan) |  |
-| Recording | Upgrade from Skype for Business to Teams Video 3: Coexistence and Interoperability | [Видео](https://aka.ms/teams-upgrade-coexistence-interop) |  |
-| Recording | Upgrade from Skype for Business to Teams Video 4: Administrator experience | [Видео](https://aka.ms/teams-upgrade-admin) |  |
+| Video | Direct Routing Video 1: Planning for Direct Routing in Teams | [Видео](https://aka.ms/teams-dr-plan) | [Deck](https://aka.ms/teams-direct-routing-deck) |
+| Video | Direct Routing Video 2: Configuring and Managing Direct Routing in Teams | [Видео](https://aka.ms/teams-dr-config) |  |
+| Video | Direct Routing Video 3: Migrating to Direct Routing in Teams | [Видео](https://aka.ms/teams-dr-migrate) |  | English | 
+| Video | Upgrade from Skype for Business to Teams Video 1: Introduction to Upgrade | [Видео](https://aka.ms/teams-upgrade-intro) | [Deck](https://aka.ms/teams-upgrade-deck) |
+| Video | Upgrade from Skype for Business to Teams Video 2: Plan your upgrade | [Видео](https://aka.ms/teams-upgrade-plan) |  |
+| Video | Upgrade from Skype for Business to Teams Video 3: Coexistence and Interoperability | [Видео](https://aka.ms/teams-upgrade-coexistence-interop) |  |
+| Video | Upgrade from Skype for Business to Teams Video 4: Administrator experience | [Видео](https://aka.ms/teams-upgrade-admin) |  |
 
 # Resources for making demonstrations
 You will find here list of guides. To make the demo happens you need to get start Microsoft 365 Hero Demo tenant on the CDX portal. https://cdx.transform.microsoft.com.
@@ -109,7 +109,7 @@ It is required to use Partner Account to get access to the portal.
 |  | []() | Poly |
 |  | []() | Lenovo |
 
-# Cloud Video Interop Solutions from Microsoft Partners
+# Cloud Video Interop Solutions by Microsoft Partners
 | Type | Title | Brand |
 | ----- | ----- | ----- |
 | URL | [bluejeans-gateway-microsoft-teams](https://www.bluejeans.com/resources/product-video/bluejeans-gateway-microsoft-teams) | BlueJeans |
@@ -134,7 +134,7 @@ It is required to use Partner Account to get access to the portal.
 # Additional resources
 | Type | Title |
 | --- | --- |
-| Recordings | [Подготовка к MS-300: Configure and manage Teams](https://note.microsoft.com/CatalogueDisplayPage-SRDEM15229_CatalogDisplayPage1.html) |
+| Video | [Подготовка к MS-300: Configure and manage Teams](https://note.microsoft.com/CatalogueDisplayPage-SRDEM15229_CatalogDisplayPage1.html) |
 | Collection | [You’re on the Teams Calling & Meetings Track](https://www.microsoft.com/microsoft-365/partners/tech-hub/calling-meetings) |
 | Portal | [Microsoft 365 Technical Readiness Hub](https://www.microsoft.com/microsoft-365/partners/tech-hub/) |
 | Portal | [https://www.microsoft.com/microsoft-365/partners/partner-marketing-toolkit](https://www.microsoft.com/microsoft-365/partners/partner-marketing-toolkit) |
