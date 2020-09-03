@@ -67,7 +67,7 @@ These sessions are about Callings, Meetings, Team Meeting Room devices, and Live
 | Video | [Plan and implement a successful upgrade from Skype for Business to Microsoft Teams](https://medius.studios.ms/video/asset/HIGHMP4/IG19-BRK3232) |
 
 # Recordings of IT Pro Academy Microsoft Teams
-### Набор тренингов для [ИТ ПРО аудитории по  Microsoft Teams](https://aka.ms/teamsacademy)
+### Набор тренингов для ИТ ПРО аудитории по  Microsoft Teams https://aka.ms/teamsacademy
 
 | Type | Title | Video | Deck |
 | ------- | ------- | ------- | ------- |
@@ -78,21 +78,22 @@ These sessions are about Callings, Meetings, Team Meeting Room devices, and Live
 | Video | Upgrade from Skype for Business to Teams Video 2: Plan your upgrade | [Видео](https://aka.ms/teams-upgrade-plan) |  |
 | Video | Upgrade from Skype for Business to Teams Video 3: Coexistence and Interoperability | [Видео](https://aka.ms/teams-upgrade-coexistence-interop) |  |
 | Video | Upgrade from Skype for Business to Teams Video 4: Administrator experience | [Видео](https://aka.ms/teams-upgrade-admin) |  |
+| Video | Live Events | [Video](https://aka.ms/teams-live-events-session) | [Deck](https://aka.ms/teams-live-events-deck) |
 
 # Resources for making demonstrations
 You will find here list of guides. To make the demo happens you need to get start Microsoft 365 Hero Demo tenant on the CDX portal. https://cdx.transform.microsoft.com.
 It is required to use Partner Account to get access to the portal.
 
 | Type | Title|
-| ------- | ------- |
-| Guide | [Microsoft Teams Calling - IT Pro](https://cdx.transform.microsoft.com/experience-detail/9d78f068-8e78-4aca-abe7-052ec77ac4e7) |
-| Guide and slides | [Microsoft 365 Business Voice (US)](https://cdx.transform.microsoft.com/experience-detail/8638016f-749b-41cb-9f56-697f8945eb56) |
-| Guide | [Microsoft Teams Meetings Hero Demo](https://cdx.transform.microsoft.com/experience-detail/e4886da3-75ec-4584-ba4e-d5846d22b33d) |
-| Guide and slides | [Live Events in Teams](https://cdx.transform.microsoft.com/experience-detail/d5318902-0736-4127-b80e-ef8d161123c1) |
-| Interactive guide | Transform your meetings with Microsoft Teams http://aka.ms/MicrosoftTeamsRoomsDemo |
-| Demo video | Transform every meeting with Microsoft Teams Rooms http://aka.ms/MicrosoftTeamsRoomsVideo |
-|  | []() |
-|  | []() |
+| ------- | ------- | ------ |
+| Guide | [Microsoft Teams Calling - IT Pro](https://cdx.transform.microsoft.com/experience-detail/9d78f068-8e78-4aca-abe7-052ec77ac4e7) | English |
+| Guide and slides | [Microsoft 365 Business Voice (US)](https://cdx.transform.microsoft.com/experience-detail/8638016f-749b-41cb-9f56-697f8945eb56) | English |
+| Guide | [Microsoft Teams Meetings Hero Demo](https://cdx.transform.microsoft.com/experience-detail/e4886da3-75ec-4584-ba4e-d5846d22b33d) | English |
+| Guide and slides | [Live Events in Teams](https://cdx.transform.microsoft.com/experience-detail/d5318902-0736-4127-b80e-ef8d161123c1) | English |
+| Interactive guide | Transform your meetings with Microsoft Teams http://aka.ms/MicrosoftTeamsRoomsDemo | English |
+| Demo video | Transform every meeting with Microsoft Teams Rooms http://aka.ms/MicrosoftTeamsRoomsVideo | English |
+| Demo video | [Преобразите свои собрания с комнатами Microsoft Teams](https://www.youtube.com/watch?v=3mzA87gksp0) | Русский|
+|  | []() |  |
 
 # Teams Meeting Room Devices
 | Type | Title | Brand | Language |
@@ -108,7 +109,7 @@ It is required to use Partner Account to get access to the portal.
 | Portal | [LOGITECH + MICROSOFT](https://www.logitech.com/ru-ru/video-collaboration/partners/microsoft.html) | Logitech | Русский |
 | Video | [Описание оборудования](https://drive.google.com/file/d/1C76pUbKRapy988ANb9DvYCsifMLMJxeB/view) | Logitech | Русский |
 | Guide | [Room Solutions Configuration Guide](https://www.logitech.com/en-us/video-collaboration/products/tap/tap-installation-guide/microsoft.html ) | Logitech |
-| Guide | []() | Logitech |  |
+| Guide | [Logitech Room Solutions for Microsoft Teams Rooms Datasheet Web RU](https://github.com/EvgenyArtemyev/Partner-Learning-Plan-for-Microsoft-Teams/blob/master/Logitech%20Room%20Solutions%20for%20Microsoft%20Teams%20Rooms%20Datasheet%20Web%20RU%20(1).pdf) | Logitech |  |
 |  | []() | Yealink |  |
 |  | []() | Crestron |  |
 |  | []() | Poly |  |
@@ -124,10 +125,10 @@ It is required to use Partner Account to get access to the portal.
 | PDF guide | [MS TEAMS Office 365 Calendar Setup.pdf](https://github.com/EvgenyArtemyev/Partner-Learning-Plan-for-Microsoft-Teams/blob/master/MS%20TEAMS%20Requirements.pdf) | BlueJeans |
 | Guides | [Integrating Microsoft Teams with Pexip Infinity](https://docs.pexip.com/admin/integrate_teams.htm) | Pexip |
 | Portal | [Video Conferencing Solutions for Microsoft](https://www.pexip.com/microsoft-interoperability) | Pexip |
-|  | []() | Pexip |
-|  | []() | Pexip |
-|  | []() | Pexip |
-|  | []() | Pexip |
+|  | []() |  |
+|  | []() |  |
+|  | []() |  |
+|  | []() |  |
 
 
 # Licensing resources
