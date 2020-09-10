@@ -62,15 +62,14 @@ These sessions are about Callings, Meetings, Team Meeting Room devices, and Live
 You will find here list of guides. To make the demo happens you need to get start Microsoft 365 Hero Demo tenant on the CDX portal. https://cdx.transform.microsoft.com.
 It is required to use Partner Account to get access to the portal and demos.
 
-| Type | Title | Language |
-| ------- | ------- | ------- |
+| Type | Title |
+| ------- | ------- |
 | Guide | [Microsoft Teams Calling - IT Pro](https://cdx.transform.microsoft.com/experience-detail/9d78f068-8e78-4aca-abe7-052ec77ac4e7) |
 | Guide and slides | [Microsoft 365 Business Voice (US)](https://cdx.transform.microsoft.com/experience-detail/8638016f-749b-41cb-9f56-697f8945eb56) |
 | Guide | [Microsoft Teams Meetings Hero Demo](https://cdx.transform.microsoft.com/experience-detail/e4886da3-75ec-4584-ba4e-d5846d22b33d) |
 | Guide and slides | [Live Events in Teams](https://cdx.transform.microsoft.com/experience-detail/d5318902-0736-4127-b80e-ef8d161123c1) |
 | Interactive guide | Transform your meetings with Microsoft Teams<br>http://aka.ms/MicrosoftTeamsRoomsDemo |
 | Demo video | Transform every meeting with Microsoft Teams Rooms<br>http://aka.ms/MicrosoftTeamsRoomsVideo |
-
 | Interactive guide | [Teams basics](https://go.microsoft.com/fwlink/p/?linkid=2132087) |
 | Interactive guide | [Meetings and chats](https://go.microsoft.com/fwlink/p/?linkid=2131944) |
 | Interactive guide | [Tips and tricks](https://go.microsoft.com/fwlink/p/?linkid=2131945) |
