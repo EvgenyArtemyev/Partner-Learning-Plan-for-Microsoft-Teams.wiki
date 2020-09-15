@@ -9,3 +9,5 @@
 * [Шаги по настройке SBC в мульти тенантом режиме](https://docs.microsoft.com/en-us/microsoftteams/direct-routing-sbc-multiple-tenants)
 
 * Лабораторная [Deploy an **AudioCodes** Session Border Controller on Azure](https://github.com/tlothering/AudioCodes_SBC_on_Azure)
+
+* [Мастер по настойке Dial Plan](https://www.ucdialplans.com/)
