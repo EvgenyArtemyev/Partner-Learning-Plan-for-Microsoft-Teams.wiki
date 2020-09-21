@@ -127,6 +127,13 @@ It is required to use Partner Account to get access to the portal and demos.
 | Portal | [Microsoft 365 Technical Readiness Hub](https://www.microsoft.com/microsoft-365/partners/tech-hub/) |
 | Portal | [https://www.microsoft.com/microsoft-365/partners/partner-marketing-toolkit](https://www.microsoft.com/microsoft-365/partners/partner-marketing-toolkit) |
 | Portal | [https://www.microsoft.com/microsoft-365/partners/resources?filters=teamwork](https://www.microsoft.com/microsoft-365/partners/resources?filters=teamwork) |
+| Guide | https://www.microsoft.com/microsoft-365/partners/teams-meetings-calling-devices-guide |
+| Workshop | [Deliver successful Meeting and Calling workshops](https://www.microsoft.com/microsoft-365/partners/videos/deliver-successful-meetings-and-calling-workshops) |
+| Workshop | [Deliver successful Meeting and Calling workshops Presentation ](https://www.microsoft.com/microsoft-365/partners/resources/deliver-successful-meetings-and-calling-workshops) |
+| Workshop Deck | [Download materials for the Teams Meetings and Meeting Rooms Workshop](https://aka.ms/meetingsworkshop) |
+| Workshop Deck | [Download materials for the Teams Calling Workshop](https://aka.ms/callingworkshop) |
+|  | []() |
+|  | []() |
 
 # Individual Technical sessions for MAPS/Silver & Gold Microsoft Partners delivered by Microsoft Partner Technical Consultants*;
 | Type | Title | Link to register |
